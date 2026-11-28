@@ -1,0 +1,33 @@
+{
+  "watch": {
+    "ViceCream": []
+  },
+  "issued": {
+    "PlushPepe": 2825,
+    "ViceCream": 444545,
+    "JingleBells": 69561,
+    "LolPop": 435439,
+    "HomemadeCake": 180795,
+    "WhipCupcake": 285307,
+    "XmasStocking": 233478
+  },
+  "checked": {
+    "PlushPepe": 2825,
+    "ViceCream": 444545,
+    "JingleBells": 69561,
+    "LolPop": 435439,
+    "HomemadeCake": 180795,
+    "WhipCupcake": 285307,
+    "XmasStocking": 233478
+  },
+  "available": [],
+  "total": {
+    "PlushPepe": 2861,
+    "ViceCream": 490553,
+    "JingleBells": 99059,
+    "LolPop": 468745,
+    "HomemadeCake": 199482,
+    "WhipCupcake": 367619,
+    "XmasStocking": 334632
+  }
+}
