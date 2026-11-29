@@ -1,0 +1,210 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Определение стоимости доставки",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод s",
+      "x": 800,
+      "y": 210
+    },
+    {
+      "id": 3,
+      "type": "decision",
+      "text": "s < 1000",
+      "x": 800,
+      "y": 330
+    },
+    {
+      "id": 4,
+      "type": "process",
+      "text": "d = 300",
+      "x": 420,
+      "y": 460
+    },
+    {
+      "id": 5,
+      "type": "decision",
+      "text": "s < 3000",
+      "x": 1020,
+      "y": 460
+    },
+    {
+      "id": 6,
+      "type": "process",
+      "text": "d = 150",
+      "x": 820,
+      "y": 600
+    },
+    {
+      "id": 7,
+      "type": "process",
+      "text": "d = 0",
+      "x": 1220,
+      "y": 600
+    },
+    {
+      "id": 8,
+      "type": "process",
+      "text": "total = s + d",
+      "x": 800,
+      "y": 820
+    },
+    {
+      "id": 9,
+      "type": "io",
+      "text": "Вывод \"Доставка:\", d, \"руб., итого:\", total, \"руб.\"",
+      "x": 800,
+      "y": 950
+    },
+    {
+      "id": 10,
+      "type": "start",
+      "text": "Конец",
+      "x": 800,
+      "y": 1080
+    }
+  ],
+  "edges": [
+    {
+      "id": 11,
+      "from": 1,
+      "to": 2,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 12,
+      "from": 2,
+      "to": 3,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 13,
+      "from": 3,
+      "to": 4,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 14,
+      "from": 3,
+      "to": 5,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 15,
+      "from": 5,
+      "to": 6,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 16,
+      "from": 5,
+      "to": 7,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 17,
+      "from": 4,
+      "to": 8,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 18,
+      "from": 6,
+      "to": 8,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 19,
+      "from": 7,
+      "to": 8,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 20,
+      "from": 8,
+      "to": 9,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 21,
+      "from": 9,
+      "to": 10,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    }
+  ]
+}

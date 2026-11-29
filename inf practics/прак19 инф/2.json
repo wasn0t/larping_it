@@ -1,0 +1,122 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Нахождение минимального из двух чисел",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод a, b",
+      "x": 800,
+      "y": 220
+    },
+    {
+      "id": 3,
+      "type": "decision",
+      "text": "a < b",
+      "x": 800,
+      "y": 350
+    },
+    {
+      "id": 4,
+      "type": "io",
+      "text": "Вывод a",
+      "x": 620,
+      "y": 480
+    },
+    {
+      "id": 5,
+      "type": "io",
+      "text": "Вывод b",
+      "x": 980,
+      "y": 480
+    },
+    {
+      "id": 6,
+      "type": "start",
+      "text": "Конец",
+      "x": 800,
+      "y": 620
+    }
+  ],
+  "edges": [
+    {
+      "id": 7,
+      "from": 1,
+      "to": 2,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 8,
+      "from": 2,
+      "to": 3,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 9,
+      "from": 3,
+      "to": 4,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 10,
+      "from": 3,
+      "to": 5,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 11,
+      "from": 4,
+      "to": 6,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 12,
+      "from": 5,
+      "to": 6,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    }
+  ]
+}

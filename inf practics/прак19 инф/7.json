@@ -1,0 +1,341 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Среднее арифметическое и проверка",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод a, b, c",
+      "x": 800,
+      "y": 210
+    },
+    {
+      "id": 3,
+      "type": "process",
+      "text": "avg = (a + b + c) / 3\nmn = a\nmx = a",
+      "x": 800,
+      "y": 330
+    },
+    {
+      "id": 4,
+      "type": "decision",
+      "text": "b < mn",
+      "x": 800,
+      "y": 460
+    },
+    {
+      "id": 5,
+      "type": "process",
+      "text": "mn = b",
+      "x": 580,
+      "y": 580
+    },
+    {
+      "id": 6,
+      "type": "decision",
+      "text": "c < mn",
+      "x": 800,
+      "y": 710
+    },
+    {
+      "id": 7,
+      "type": "process",
+      "text": "mn = c",
+      "x": 580,
+      "y": 830
+    },
+    {
+      "id": 8,
+      "type": "decision",
+      "text": "b > mx",
+      "x": 800,
+      "y": 960
+    },
+    {
+      "id": 9,
+      "type": "process",
+      "text": "mx = b",
+      "x": 580,
+      "y": 1080
+    },
+    {
+      "id": 10,
+      "type": "decision",
+      "text": "c > mx",
+      "x": 800,
+      "y": 1210
+    },
+    {
+      "id": 11,
+      "type": "process",
+      "text": "mx = c",
+      "x": 580,
+      "y": 1330
+    },
+    {
+      "id": 12,
+      "type": "decision",
+      "text": "mn <= avg и avg <= mx",
+      "x": 800,
+      "y": 1470
+    },
+    {
+      "id": 13,
+      "type": "io",
+      "text": "Вывод \"Среднее:\", avg, \", проверка: пройдена\"",
+      "x": 520,
+      "y": 1610
+    },
+    {
+      "id": 14,
+      "type": "io",
+      "text": "Вывод \"Среднее:\", avg, \", проверка: не пройдена\"",
+      "x": 1080,
+      "y": 1610
+    },
+    {
+      "id": 15,
+      "type": "start",
+      "text": "Конец",
+      "x": 800,
+      "y": 1760
+    }
+  ],
+  "edges": [
+    {
+      "id": 16,
+      "from": 1,
+      "to": 2,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 17,
+      "from": 2,
+      "to": 3,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 18,
+      "from": 3,
+      "to": 4,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 19,
+      "from": 4,
+      "to": 5,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 20,
+      "from": 4,
+      "to": 6,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 21,
+      "from": 5,
+      "to": 6,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 22,
+      "from": 6,
+      "to": 7,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 23,
+      "from": 6,
+      "to": 8,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 24,
+      "from": 7,
+      "to": 8,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 25,
+      "from": 8,
+      "to": 9,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 26,
+      "from": 8,
+      "to": 10,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 27,
+      "from": 9,
+      "to": 10,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 28,
+      "from": 10,
+      "to": 11,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 29,
+      "from": 10,
+      "to": 12,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 30,
+      "from": 11,
+      "to": 12,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 31,
+      "from": 12,
+      "to": 13,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 32,
+      "from": 12,
+      "to": 14,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 33,
+      "from": 13,
+      "to": 15,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 34,
+      "from": 14,
+      "to": 15,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    }
+  ]
+}

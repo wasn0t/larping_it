@@ -1,0 +1,172 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Определение знака числа",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод x",
+      "x": 800,
+      "y": 210
+    },
+    {
+      "id": 3,
+      "type": "decision",
+      "text": "x > 0",
+      "x": 800,
+      "y": 330
+    },
+    {
+      "id": 4,
+      "type": "io",
+      "text": "Вывод \"Положительное\"",
+      "x": 440,
+      "y": 460
+    },
+    {
+      "id": 5,
+      "type": "decision",
+      "text": "x < 0",
+      "x": 1020,
+      "y": 460
+    },
+    {
+      "id": 6,
+      "type": "io",
+      "text": "Вывод \"Отрицательное\"",
+      "x": 820,
+      "y": 600
+    },
+    {
+      "id": 7,
+      "type": "io",
+      "text": "Вывод \"Ноль\"",
+      "x": 1220,
+      "y": 600
+    },
+    {
+      "id": 8,
+      "type": "start",
+      "text": "Конец",
+      "x": 800,
+      "y": 820
+    }
+  ],
+  "edges": [
+    {
+      "id": 9,
+      "from": 1,
+      "to": 2,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 10,
+      "from": 2,
+      "to": 3,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "straight",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 11,
+      "from": 3,
+      "to": 4,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 12,
+      "from": 3,
+      "to": 5,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 13,
+      "from": 5,
+      "to": 6,
+      "source": "left",
+      "target": "top",
+      "label": "Да",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 14,
+      "from": 5,
+      "to": 7,
+      "source": "right",
+      "target": "top",
+      "label": "Нет",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 15,
+      "from": 4,
+      "to": 8,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 16,
+      "from": 6,
+      "to": 8,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    },
+    {
+      "id": 17,
+      "from": 7,
+      "to": 8,
+      "source": "bottom",
+      "target": "top",
+      "label": "",
+      "route": "orthogonal",
+      "color": "#000000",
+      "tip": "triangle",
+      "width": 2.5
+    }
+  ]
+}
