@@ -1,0 +1,246 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Сумма квадратов положительных чисел (основная)",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 80
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод n",
+      "x": 800,
+      "y": 190
+    },
+    {
+      "id": 3,
+      "type": "process",
+      "text": "s = 0",
+      "x": 800,
+      "y": 300
+    },
+    {
+      "id": 4,
+      "type": "for",
+      "text": "i = 1, n, 1",
+      "x": 800,
+      "y": 420
+    },
+    {
+      "id": 5,
+      "type": "io",
+      "text": "Ввод x",
+      "x": 800,
+      "y": 540
+    },
+    {
+      "id": 6,
+      "type": "decision",
+      "text": "x > 0",
+      "x": 800,
+      "y": 660
+    },
+    {
+      "id": 7,
+      "type": "predefined",
+      "text": "q = square(x)",
+      "x": 800,
+      "y": 790
+    },
+    {
+      "id": 8,
+      "type": "process",
+      "text": "s = s + q",
+      "x": 800,
+      "y": 910
+    },
+    {
+      "id": 9,
+      "type": "io",
+      "text": "Вывод s",
+      "x": 1080,
+      "y": 420
+    },
+    {
+      "id": 10,
+      "type": "start",
+      "text": "Конец",
+      "x": 1080,
+      "y": 540
+    }
+  ],
+  "edges": [
+    {
+      "id": 11,
+      "from": 1,
+      "to": 2,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 12,
+      "from": 2,
+      "to": 3,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 13,
+      "from": 3,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 14,
+      "from": 4,
+      "to": 5,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 15,
+      "from": 5,
+      "to": 6,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 16,
+      "from": 6,
+      "to": 7,
+      "label": "Да",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 17,
+      "from": 7,
+      "to": 8,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 18,
+      "from": 8,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 717,
+          "y": 910
+        },
+        {
+          "x": 660,
+          "y": 910
+        },
+        {
+          "x": 660,
+          "y": 420
+        },
+        {
+          "x": 704,
+          "y": 420
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "from": 6,
+      "to": 4,
+      "label": "Нет",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 730,
+          "y": 660
+        },
+        {
+          "x": 660,
+          "y": 660
+        },
+        {
+          "x": 660,
+          "y": 420
+        },
+        {
+          "x": 704,
+          "y": 420
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "from": 4,
+      "to": 9,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "right",
+      "target": "left",
+      "route": "straight"
+    },
+    {
+      "id": 21,
+      "from": 9,
+      "to": 10,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    }
+  ]
+}

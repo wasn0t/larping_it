@@ -1,0 +1,155 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Подсчёт чисел до нуля (постусловие)",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "process",
+      "text": "count = 0",
+      "x": 800,
+      "y": 220
+    },
+    {
+      "id": 3,
+      "type": "io",
+      "text": "Ввод x",
+      "x": 800,
+      "y": 340
+    },
+    {
+      "id": 4,
+      "type": "decision",
+      "text": "x != 0",
+      "x": 800,
+      "y": 470
+    },
+    {
+      "id": 5,
+      "type": "process",
+      "text": "count = count + 1",
+      "x": 540,
+      "y": 470
+    },
+    {
+      "id": 6,
+      "type": "io",
+      "text": "Вывод count",
+      "x": 800,
+      "y": 600
+    },
+    {
+      "id": 7,
+      "type": "start",
+      "text": "Конец",
+      "x": 800,
+      "y": 720
+    }
+  ],
+  "edges": [
+    {
+      "id": 8,
+      "from": 1,
+      "to": 2,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 9,
+      "from": 2,
+      "to": 3,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 10,
+      "from": 3,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 11,
+      "from": 4,
+      "to": 5,
+      "label": "Да",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "right",
+      "route": "straight"
+    },
+    {
+      "id": 12,
+      "from": 5,
+      "to": 3,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "top",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 540,
+          "y": 435
+        },
+        {
+          "x": 540,
+          "y": 340
+        },
+        {
+          "x": 725,
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "from": 4,
+      "to": 6,
+      "label": "Нет",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 14,
+      "from": 6,
+      "to": 7,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    }
+  ]
+}

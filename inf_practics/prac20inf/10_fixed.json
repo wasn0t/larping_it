@@ -1,0 +1,178 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Сумма чисел от 1 до n (исправленная)",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод n",
+      "x": 800,
+      "y": 220
+    },
+    {
+      "id": 3,
+      "type": "process",
+      "text": "s = 0, i = 1",
+      "x": 800,
+      "y": 340
+    },
+    {
+      "id": 4,
+      "type": "decision",
+      "text": "i <= n",
+      "x": 800,
+      "y": 470
+    },
+    {
+      "id": 5,
+      "type": "process",
+      "text": "s = s + i",
+      "x": 800,
+      "y": 600
+    },
+    {
+      "id": 6,
+      "type": "process",
+      "text": "i = i + 1",
+      "x": 800,
+      "y": 720
+    },
+    {
+      "id": 7,
+      "type": "io",
+      "text": "Вывод s",
+      "x": 1080,
+      "y": 470
+    },
+    {
+      "id": 8,
+      "type": "start",
+      "text": "Конец",
+      "x": 1080,
+      "y": 600
+    }
+  ],
+  "edges": [
+    {
+      "id": 9,
+      "from": 1,
+      "to": 2,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 10,
+      "from": 2,
+      "to": 3,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 11,
+      "from": 3,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 12,
+      "from": 4,
+      "to": 5,
+      "label": "Да",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 13,
+      "from": 5,
+      "to": 6,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 14,
+      "from": 6,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 717,
+          "y": 720
+        },
+        {
+          "x": 660,
+          "y": 720
+        },
+        {
+          "x": 660,
+          "y": 470
+        },
+        {
+          "x": 730,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "from": 4,
+      "to": 7,
+      "label": "Нет",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "right",
+      "target": "left",
+      "route": "straight"
+    },
+    {
+      "id": 16,
+      "from": 7,
+      "to": 8,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    }
+  ]
+}

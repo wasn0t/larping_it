@@ -1,0 +1,227 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Подсчёт положительных элементов",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод n",
+      "x": 800,
+      "y": 220
+    },
+    {
+      "id": 3,
+      "type": "process",
+      "text": "count = 0",
+      "x": 800,
+      "y": 340
+    },
+    {
+      "id": 4,
+      "type": "for",
+      "text": "i = 1, n, 1",
+      "x": 800,
+      "y": 460
+    },
+    {
+      "id": 5,
+      "type": "io",
+      "text": "Ввод x",
+      "x": 800,
+      "y": 580
+    },
+    {
+      "id": 6,
+      "type": "decision",
+      "text": "x > 0",
+      "x": 800,
+      "y": 700
+    },
+    {
+      "id": 7,
+      "type": "process",
+      "text": "count = count + 1",
+      "x": 800,
+      "y": 820
+    },
+    {
+      "id": 8,
+      "type": "io",
+      "text": "Вывод count",
+      "x": 1080,
+      "y": 460
+    },
+    {
+      "id": 9,
+      "type": "start",
+      "text": "Конец",
+      "x": 1080,
+      "y": 580
+    }
+  ],
+  "edges": [
+    {
+      "id": 10,
+      "from": 1,
+      "to": 2,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 11,
+      "from": 2,
+      "to": 3,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 12,
+      "from": 3,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 13,
+      "from": 4,
+      "to": 5,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 14,
+      "from": 5,
+      "to": 6,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 15,
+      "from": 6,
+      "to": 7,
+      "label": "Да",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 16,
+      "from": 7,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 717,
+          "y": 820
+        },
+        {
+          "x": 660,
+          "y": 820
+        },
+        {
+          "x": 660,
+          "y": 460
+        },
+        {
+          "x": 704,
+          "y": 460
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "from": 6,
+      "to": 4,
+      "label": "Нет",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 730,
+          "y": 700
+        },
+        {
+          "x": 660,
+          "y": 700
+        },
+        {
+          "x": 660,
+          "y": 460
+        },
+        {
+          "x": 704,
+          "y": 460
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "from": 4,
+      "to": 8,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "right",
+      "target": "left",
+      "route": "straight"
+    },
+    {
+      "id": 19,
+      "from": 8,
+      "to": 9,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    }
+  ]
+}

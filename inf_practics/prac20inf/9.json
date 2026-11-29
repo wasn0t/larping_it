@@ -1,0 +1,399 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Подсчёт пар равных элементов (вложенные циклы)",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Начало",
+      "x": 760,
+      "y": 80
+    },
+    {
+      "id": 2,
+      "type": "io",
+      "text": "Ввод n",
+      "x": 760,
+      "y": 190
+    },
+    {
+      "id": 3,
+      "type": "process",
+      "text": "a = []",
+      "x": 760,
+      "y": 300
+    },
+    {
+      "id": 4,
+      "type": "for",
+      "text": "i = 0, n - 1, 1",
+      "x": 760,
+      "y": 420
+    },
+    {
+      "id": 5,
+      "type": "io",
+      "text": "Ввод x",
+      "x": 760,
+      "y": 540
+    },
+    {
+      "id": 6,
+      "type": "process",
+      "text": "a.append(x)",
+      "x": 760,
+      "y": 660
+    },
+    {
+      "id": 7,
+      "type": "process",
+      "text": "count = 0",
+      "x": 1160,
+      "y": 190
+    },
+    {
+      "id": 8,
+      "type": "for",
+      "text": "i = 0, n - 2, 1",
+      "x": 1160,
+      "y": 310
+    },
+    {
+      "id": 9,
+      "type": "for",
+      "text": "j = i + 1, n - 1, 1",
+      "x": 1160,
+      "y": 430
+    },
+    {
+      "id": 10,
+      "type": "decision",
+      "text": "a[i] = a[j]",
+      "x": 1160,
+      "y": 560
+    },
+    {
+      "id": 11,
+      "type": "process",
+      "text": "count = count + 1",
+      "x": 1160,
+      "y": 690
+    },
+    {
+      "id": 12,
+      "type": "io",
+      "text": "Вывод count",
+      "x": 1160,
+      "y": 820
+    },
+    {
+      "id": 13,
+      "type": "start",
+      "text": "Конец",
+      "x": 1160,
+      "y": 940
+    }
+  ],
+  "edges": [
+    {
+      "id": 14,
+      "from": 1,
+      "to": 2,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 15,
+      "from": 2,
+      "to": 3,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 16,
+      "from": 3,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 17,
+      "from": 4,
+      "to": 5,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 18,
+      "from": 5,
+      "to": 6,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 19,
+      "from": 6,
+      "to": 4,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 677,
+          "y": 660
+        },
+        {
+          "x": 620,
+          "y": 660
+        },
+        {
+          "x": 620,
+          "y": 420
+        },
+        {
+          "x": 664,
+          "y": 420
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "from": 4,
+      "to": 7,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "right",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 856,
+          "y": 420
+        },
+        {
+          "x": 920,
+          "y": 420
+        },
+        {
+          "x": 920,
+          "y": 190
+        },
+        {
+          "x": 1077,
+          "y": 190
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "from": 7,
+      "to": 8,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 22,
+      "from": 8,
+      "to": 9,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 23,
+      "from": 9,
+      "to": 10,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 24,
+      "from": 10,
+      "to": 11,
+      "label": "Да",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 25,
+      "from": 11,
+      "to": 9,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 1077,
+          "y": 690
+        },
+        {
+          "x": 1020,
+          "y": 690
+        },
+        {
+          "x": 1020,
+          "y": 430
+        },
+        {
+          "x": 1064,
+          "y": 430
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "from": 10,
+      "to": 9,
+      "label": "Нет",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 1090,
+          "y": 560
+        },
+        {
+          "x": 1020,
+          "y": 560
+        },
+        {
+          "x": 1020,
+          "y": 430
+        },
+        {
+          "x": 1064,
+          "y": 430
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "from": 9,
+      "to": 8,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "right",
+      "target": "right",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 1256,
+          "y": 430
+        },
+        {
+          "x": 1300,
+          "y": 430
+        },
+        {
+          "x": 1300,
+          "y": 310
+        },
+        {
+          "x": 1256,
+          "y": 310
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "from": 8,
+      "to": 12,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "left",
+      "target": "left",
+      "route": "orthogonal",
+      "routePoints": [
+        {
+          "x": 1064,
+          "y": 310
+        },
+        {
+          "x": 970,
+          "y": 310
+        },
+        {
+          "x": 970,
+          "y": 820
+        },
+        {
+          "x": 1075,
+          "y": 820
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "from": 12,
+      "to": 13,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    }
+  ]
+}

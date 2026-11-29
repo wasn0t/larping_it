@@ -1,0 +1,53 @@
+{
+  "format": "flowchart-lab-1",
+  "name": "Функция square(x)",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "square(x)",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": 2,
+      "type": "process",
+      "text": "res = x * x",
+      "x": 800,
+      "y": 230
+    },
+    {
+      "id": 3,
+      "type": "start",
+      "text": "Возврат res",
+      "x": 800,
+      "y": 360
+    }
+  ],
+  "edges": [
+    {
+      "id": 4,
+      "from": 1,
+      "to": 2,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    },
+    {
+      "id": 5,
+      "from": 2,
+      "to": 3,
+      "label": "",
+      "color": "#000000",
+      "width": 2.5,
+      "tip": "triangle",
+      "source": "bottom",
+      "target": "top",
+      "route": "straight"
+    }
+  ]
+}
