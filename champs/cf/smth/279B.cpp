@@ -105,38 +105,14 @@ vector<bool> sieve(int n) {
 
 
 void solve() {
-    ll n, t;
-    cin >> n >> t;
-    vector<ll> books(n);
-    for (ll i = 0; i < n; i++) {
-        cin >> books[i]; 
+    ll res = 1, n, k;
+    cin >> n >> k;
+    for (ll i = 2; i <= n; i++) {
+        res += fast_pow(i,k,MOD);
     }
-    vector<ll> prefix(n);
-    prefix[0] = books[0];
-    for (ll i = 1; i < n; i++) {
-        prefix[i] = prefix[i-1] + books[i];
-    }
-    ll i = 0,j = 0, res = 0, temp_t = 0;
-    while (temp_t <= t) {
-        temp_t += books[j];
-        if (temp_t > t) {
-            res = max(j-i, res);
-            while (temp_t > t) {
-                temp_t-=books[i];
-                i++;
-            }
-        
-        }
-        if (j != n-1) {
-            j++;
-        } else {
-            break;
-        }
-    }
-    cout << res;
-
-
+    cout << res % MOD;
 }
+
 int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
