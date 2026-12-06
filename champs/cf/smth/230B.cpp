@@ -105,23 +105,14 @@ vector<bool> sieve(int n) {
 
 
 void solve() {
-    ll n, a;
-    cin >> n;
-    for(ll i = 0; i < n; i++) {
-        cin >> a;
-        if (sqrt(a) == round(sqrt(a)) && is_prime(round(sqrt(a)))) {
-            cout << "YES" << "\n";
-        } else {
-            cout << "NO" << "\n";
-        }
-    }
+    
 }
 int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
     ll t;
-    //cin >> t;
-    t = 1;
+    cin >> t;
+    //t = 1;
     while (t) {
         solve();
         t--;
