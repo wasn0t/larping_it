@@ -7,7 +7,6 @@ import time
 import cv2
 import numpy as np
 
-# Расширенная 70-уровневая шкала яркости для плавных градиентов и высокой детализации
 ASCII_CHARS = np.array(
     list(
         " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
@@ -15,7 +14,7 @@ ASCII_CHARS = np.array(
 )
 
 
-def play_ascii_video(video_path, use_color=True, clip_limit=2.0):
+def play_ascii_video(video_path, use_color=True, clip_limit=2.0, mute=False):
   if not os.path.exists(video_path):
     print(f"Ошибка: файл '{video_path}' не найден.", file=sys.stderr)
     sys.exit(1)
@@ -32,18 +31,26 @@ def play_ascii_video(video_path, use_color=True, clip_limit=2.0):
 
   clahe = cv2.createCLAHE(clipLimit=clip_limit, tileGridSize=(8, 8))
 
-  audio_process = subprocess.Popen(
-      [
-          "ffplay",
-          "-nodisp",
-          "-autoexit",
-          "-loglevel",
-          "quiet",
-          video_path,
-      ],
-      stdout=subprocess.DEVNULL,
-      stderr=subprocess.DEVNULL,
-  )
+  audio_process = None
+  if not mute and shutil.which("ffplay"):
+    audio_process = subprocess.Popen(
+        [
+            "ffplay",
+            "-nodisp",
+            "-autoexit",
+            "-loglevel",
+            "quiet",
+            video_path,
+        ],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+  elif not mute:
+    print(
+        "Предупреждение: ffplay не найден, запуск без звука (установите: brew install ffmpeg)",
+        file=sys.stderr,
+    )
+    time.sleep(1.5)
 
   sys.stdout.write("\033[?25l\033[2J")
   sys.stdout.flush()
@@ -124,7 +131,8 @@ def play_ascii_video(video_path, use_color=True, clip_limit=2.0):
     sys.stdout.write("\033[0m\033[?25h\n")
     sys.stdout.flush()
     cap.release()
-    audio_process.terminate()
+    if audio_process:
+      audio_process.terminate()
 
 
 def main():
@@ -135,13 +143,18 @@ def main():
   parser.add_argument(
       "--no-color",
       action="store_true",
-      help="Запустить в черно-белом режиме (быстрее на слабых терминалах)",
+      help="Запустить в черно-белом режиме",
   )
   parser.add_argument(
       "--contrast",
       type=float,
       default=2.0,
-      help="Сила автоконтраста CLAHE (по умолчанию 2.0; 1.0 — мягче, 4.0 — жестче)",
+      help="Сила автоконтраста CLAHE (по умолчанию 2.0)",
+  )
+  parser.add_argument(
+      "--mute",
+      action="store_true",
+      help="Воспроизвести без звука",
   )
 
   args = parser.parse_args()
@@ -149,6 +162,7 @@ def main():
       video_path=args.video,
       use_color=not args.no_color,
       clip_limit=args.contrast,
+      mute=args.mute,
   )
 
 
